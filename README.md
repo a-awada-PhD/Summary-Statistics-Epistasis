@@ -1,1 +1,1 @@
-This repository contains the summary statistics corresponding to an epistasis study in 6304 individuals of European genetic ancestry living with HIV.
+This repository contains the summary statistics corresponding to an epistasis study in 6304 individuals of European genetic ancestry living with HIV, as well as 3749 African and African Americans living with HIV.
